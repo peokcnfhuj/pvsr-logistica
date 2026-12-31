@@ -1,0 +1,12 @@
+# PVSR Logística
+
+> PVSR Logística é o site de envios e rastreio da PVSR HOLDING TECH em português, para acompanhar entregas e organizar remessas.
+
+- [Início](https://pvsr-logistica.vercel.app/)
+- [sobre.html](https://pvsr-logistica.vercel.app/sobre.html)
+- [blog.html](https://pvsr-logistica.vercel.app/blog.html)
+- [contato.html](https://pvsr-logistica.vercel.app/contato.html)
+- [privacidade.html](https://pvsr-logistica.vercel.app/privacidade.html)
+- [termos.html](https://pvsr-logistica.vercel.app/termos.html)
+
+Atualizado em 30/12/2026.
